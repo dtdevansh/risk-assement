@@ -1,0 +1,167 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                 String            @id @default(cuid())
+  email              String            @unique
+  name               String
+  passwordHash       String
+  role               String            // ADMIN | MANAGER | ANALYST | BORROWER
+  isActive           Boolean           @default(true)
+  mustChangePassword Boolean           @default(true)
+  sessionVersion     Int               @default(0)
+  createdById        String?
+  createdAt          DateTime          @default(now())
+  updatedAt          DateTime          @updatedAt
+  borrowerProfile    BorrowerProfile?  @relation("BorrowerUser")
+  assignedBorrowers  BorrowerProfile[] @relation("AssignedAnalyst")
+}
+
+model BorrowerProfile {
+  borrowerId            String                @id            // B123
+  userId                String                @unique
+  user                  User                  @relation("BorrowerUser", fields: [userId], references: [id])
+  assignedAnalystId     String?
+  assignedAnalyst       User?                 @relation("AssignedAnalyst", fields: [assignedAnalystId], references: [id])
+  asOfDate              String
+  declaredMonthlyIncome Int?
+  loanId                String                @unique
+  productType           String
+  sanctionedAmount      Int
+  disbursementDate      String
+  tenureMonths          Int
+  interestRatePct       Float
+  emiAmount             Int
+  outstandingBalance    Int
+  dataHash              String?
+  createdAt             DateTime              @default(now())
+  updatedAt             DateTime              @updatedAt
+  installments          Installment[]
+  autoDebitAttempts     AutoDebitAttempt[]
+  transactions          Transaction[]
+  balanceSnapshots      BalanceSnapshot[]
+  utilizationSnapshots  UtilizationSnapshot[]
+  riskSnapshots         RiskSnapshot[]
+
+  @@index([assignedAnalystId])
+}
+
+model Installment {
+  id            String          @id @default(cuid())
+  borrowerId    String
+  borrower      BorrowerProfile @relation(fields: [borrowerId], references: [borrowerId], onDelete: Cascade)
+  installmentNo Int
+  dueDate       String
+  emiDue        Int
+  amountPaid    Int
+  paidDate      String?
+  status        String          // paid | partial | missed | pending
+
+  @@unique([borrowerId, installmentNo])
+}
+
+model AutoDebitAttempt {
+  id            String          @id @default(cuid())
+  borrowerId    String
+  borrower      BorrowerProfile @relation(fields: [borrowerId], references: [borrowerId], onDelete: Cascade)
+  attemptDate   String
+  amount        Int
+  status        String          // success | failed
+  failureReason String?
+}
+
+model Transaction {
+  id         String          @id @default(cuid())
+  borrowerId String
+  borrower   BorrowerProfile @relation(fields: [borrowerId], references: [borrowerId], onDelete: Cascade)
+  txnId      String
+  date       String
+  type       String          // credit | debit
+  category   String
+  amount     Int
+
+  @@unique([borrowerId, txnId])
+}
+
+model BalanceSnapshot {
+  borrowerId     String
+  borrower       BorrowerProfile @relation(fields: [borrowerId], references: [borrowerId], onDelete: Cascade)
+  month          String          // YYYY-MM
+  accountBalance Int
+
+  @@id([borrowerId, month])
+}
+
+model UtilizationSnapshot {
+  borrowerId     String
+  borrower       BorrowerProfile @relation(fields: [borrowerId], references: [borrowerId], onDelete: Cascade)
+  month          String
+  creditLimit    Int
+  utilizedAmount Int
+
+  @@id([borrowerId, month])
+}
+
+model RiskSnapshot {
+  id                  String          @id @default(cuid())
+  borrowerId          String
+  borrower            BorrowerProfile @relation(fields: [borrowerId], references: [borrowerId], onDelete: Cascade)
+  asOfDate            String
+  source              String          // LIVE | REPLAY
+  configVersion       String
+  dataHash            String
+  assessmentStatus    String
+  riskScore           Int?
+  category            String?
+  confidence          String
+  indicatorPointsJson String          // Record<IndicatorKey, number|null>
+  topReasonKey        String?
+  createdAt           DateTime        @default(now())
+
+  @@unique([borrowerId, asOfDate, source, configVersion, dataHash])
+  @@index([asOfDate])
+}
+
+model AiAuditLog {
+  id              String   @id @default(cuid())   // shown to users as the Audit ID
+  createdAt       DateTime @default(now())
+  actorUserId     String
+  actorRole       String
+  purpose         String   // ANALYST_EXPLANATION | BORROWER_EXPLANATION | QUERY_ANSWER | SIMULATION_NARRATIVE | PORTFOLIO_NARRATIVE
+  borrowerId      String?
+  source          String   // llm | template
+  model           String?
+  promptVersion   String
+  configVersion   String
+  dataHash        String?
+  factSheetHash   String
+  factSheetJson   String
+  inputText       String?  // analyst question (<= 500 chars) or scenario JSON
+  rawOutputsJson  String   // array of raw model outputs, one per attempt
+  finalOutputJson String
+  groundingJson   String
+  attempts        Int
+  fallbackReason  String?
+  latencyMs       Int
+  inputTokens     Int?
+  outputTokens    Int?
+
+  @@index([borrowerId, createdAt])
+  @@index([purpose, createdAt])
+}
+
+model AdminAuditLog {
+  id          String   @id @default(cuid())
+  createdAt   DateTime @default(now())
+  actorUserId String
+  action      String
+  targetType  String   // USER | BORROWER | INGEST
+  targetId    String?
+  detailsJson String
+}

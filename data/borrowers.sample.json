@@ -1,0 +1,708 @@
+[
+  {
+    "borrowerId": "B101",
+    "displayName": "Aarav Sharma",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 90000,
+    "loan": {
+      "loanId": "PL-501101",
+      "productType": "personal",
+      "sanctionedAmount": 400000,
+      "disbursementDate": "2025-06-01",
+      "tenureMonths": 36,
+      "interestRatePct": 12.5,
+      "emiAmount": 13380,
+      "outstandingBalance": 254000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 13, "dueDate": "2026-06-05", "emiDue": 13380, "amountPaid": 13380, "paidDate": "2026-06-05", "status": "paid" },
+      { "installmentNo": 14, "dueDate": "2026-07-05", "emiDue": 13380, "amountPaid": 13380, "paidDate": "2026-07-05", "status": "paid" },
+      { "installmentNo": 15, "dueDate": "2026-08-05", "emiDue": 13380, "amountPaid": 13380, "paidDate": "2026-08-05", "status": "paid" },
+      { "installmentNo": 16, "dueDate": "2026-09-05", "emiDue": 13380, "amountPaid": 13380, "paidDate": "2026-09-05", "status": "paid" },
+      { "installmentNo": 17, "dueDate": "2026-10-05", "emiDue": 13380, "amountPaid": 13380, "paidDate": "2026-10-05", "status": "paid" },
+      { "installmentNo": 18, "dueDate": "2026-11-05", "emiDue": 13380, "amountPaid": 13380, "paidDate": "2026-11-05", "status": "paid" },
+      { "installmentNo": 19, "dueDate": "2026-12-05", "emiDue": 13380, "amountPaid": 0, "paidDate": null, "status": "pending" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-06-05", "amount": 13380, "status": "success" },
+      { "attemptDate": "2026-07-05", "amount": 13380, "status": "success" },
+      { "attemptDate": "2026-08-05", "amount": 13380, "status": "success" },
+      { "attemptDate": "2026-09-05", "amount": 13380, "status": "success" },
+      { "attemptDate": "2026-10-05", "amount": 13380, "status": "success" },
+      { "attemptDate": "2026-11-05", "amount": 13380, "status": "success" }
+    ],
+    "transactions": [
+      { "txnId": "B101-T1", "date": "2026-06-01", "type": "credit", "category": "salary", "amount": 90000 },
+      { "txnId": "B101-T2", "date": "2026-07-01", "type": "credit", "category": "salary", "amount": 90000 },
+      { "txnId": "B101-T3", "date": "2026-08-01", "type": "credit", "category": "salary", "amount": 90000 },
+      { "txnId": "B101-T4", "date": "2026-09-01", "type": "credit", "category": "salary", "amount": 90000 },
+      { "txnId": "B101-T5", "date": "2026-10-01", "type": "credit", "category": "salary", "amount": 90000 },
+      { "txnId": "B101-T6", "date": "2026-11-01", "type": "credit", "category": "salary", "amount": 90000 },
+      { "txnId": "B101-T7", "date": "2026-11-05", "type": "debit", "category": "emi", "amount": 13380 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 72000 },
+      { "month": "2026-07", "accountBalance": 74000 },
+      { "month": "2026-08", "accountBalance": 75000 },
+      { "month": "2026-09", "accountBalance": 74500 },
+      { "month": "2026-10", "accountBalance": 76000 },
+      { "month": "2026-11", "accountBalance": 78000 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 200000, "utilizedAmount": 38000 },
+      { "month": "2026-07", "creditLimit": 200000, "utilizedAmount": 40000 },
+      { "month": "2026-08", "creditLimit": 200000, "utilizedAmount": 42000 },
+      { "month": "2026-09", "creditLimit": 200000, "utilizedAmount": 39000 },
+      { "month": "2026-10", "creditLimit": 200000, "utilizedAmount": 41000 },
+      { "month": "2026-11", "creditLimit": 200000, "utilizedAmount": 40000 }
+    ]
+  },
+  {
+    "borrowerId": "B102",
+    "displayName": "Meera Iyer",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 75000,
+    "loan": {
+      "loanId": "AL-304102",
+      "productType": "auto",
+      "sanctionedAmount": 600000,
+      "disbursementDate": "2025-06-01",
+      "tenureMonths": 48,
+      "interestRatePct": 10.2,
+      "emiAmount": 15280,
+      "outstandingBalance": 445000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 13, "dueDate": "2026-06-05", "emiDue": 15280, "amountPaid": 15280, "paidDate": "2026-06-05", "status": "paid" },
+      { "installmentNo": 14, "dueDate": "2026-07-05", "emiDue": 15280, "amountPaid": 15280, "paidDate": "2026-07-05", "status": "paid" },
+      { "installmentNo": 15, "dueDate": "2026-08-05", "emiDue": 15280, "amountPaid": 15280, "paidDate": "2026-08-11", "status": "paid" },
+      { "installmentNo": 16, "dueDate": "2026-09-05", "emiDue": 15280, "amountPaid": 15280, "paidDate": "2026-09-05", "status": "paid" },
+      { "installmentNo": 17, "dueDate": "2026-10-05", "emiDue": 15280, "amountPaid": 15280, "paidDate": "2026-10-05", "status": "paid" },
+      { "installmentNo": 18, "dueDate": "2026-11-05", "emiDue": 15280, "amountPaid": 15280, "paidDate": "2026-11-05", "status": "paid" },
+      { "installmentNo": 19, "dueDate": "2026-12-05", "emiDue": 15280, "amountPaid": 0, "paidDate": null, "status": "pending" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-06-05", "amount": 15280, "status": "success" },
+      { "attemptDate": "2026-07-05", "amount": 15280, "status": "success" },
+      { "attemptDate": "2026-08-05", "amount": 15280, "status": "failed", "failureReason": "technical" },
+      { "attemptDate": "2026-09-05", "amount": 15280, "status": "success" },
+      { "attemptDate": "2026-10-05", "amount": 15280, "status": "success" },
+      { "attemptDate": "2026-11-05", "amount": 15280, "status": "success" }
+    ],
+    "transactions": [
+      { "txnId": "B102-T1", "date": "2026-06-01", "type": "credit", "category": "salary", "amount": 75000 },
+      { "txnId": "B102-T2", "date": "2026-07-01", "type": "credit", "category": "salary", "amount": 75000 },
+      { "txnId": "B102-T3", "date": "2026-08-01", "type": "credit", "category": "salary", "amount": 75000 },
+      { "txnId": "B102-T4", "date": "2026-09-01", "type": "credit", "category": "salary", "amount": 75000 },
+      { "txnId": "B102-T5", "date": "2026-10-01", "type": "credit", "category": "salary", "amount": 75000 },
+      { "txnId": "B102-T6", "date": "2026-11-01", "type": "credit", "category": "salary", "amount": 75000 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 52000 },
+      { "month": "2026-07", "accountBalance": 51000 },
+      { "month": "2026-08", "accountBalance": 50000 },
+      { "month": "2026-09", "accountBalance": 53000 },
+      { "month": "2026-10", "accountBalance": 54000 },
+      { "month": "2026-11", "accountBalance": 54500 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 150000, "utilizedAmount": 36000 },
+      { "month": "2026-07", "creditLimit": 150000, "utilizedAmount": 39000 },
+      { "month": "2026-08", "creditLimit": 150000, "utilizedAmount": 37500 },
+      { "month": "2026-09", "creditLimit": 150000, "utilizedAmount": 38000 },
+      { "month": "2026-10", "creditLimit": 150000, "utilizedAmount": 36000 },
+      { "month": "2026-11", "creditLimit": 150000, "utilizedAmount": 35000 }
+    ]
+  },
+  {
+    "borrowerId": "B123",
+    "displayName": "Vikram Kulkarni",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 85000,
+    "loan": {
+      "loanId": "PL-552310",
+      "productType": "personal",
+      "sanctionedAmount": 500000,
+      "disbursementDate": "2025-06-01",
+      "tenureMonths": 36,
+      "interestRatePct": 13.5,
+      "emiAmount": 16600,
+      "outstandingBalance": 312400
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 13, "dueDate": "2026-06-05", "emiDue": 16600, "amountPaid": 16600, "paidDate": "2026-06-05", "status": "paid" },
+      { "installmentNo": 14, "dueDate": "2026-07-05", "emiDue": 16600, "amountPaid": 16600, "paidDate": "2026-07-05", "status": "paid" },
+      { "installmentNo": 15, "dueDate": "2026-08-05", "emiDue": 16600, "amountPaid": 16600, "paidDate": "2026-08-09", "status": "paid" },
+      { "installmentNo": 16, "dueDate": "2026-09-05", "emiDue": 16600, "amountPaid": 16600, "paidDate": "2026-09-17", "status": "paid" },
+      { "installmentNo": 17, "dueDate": "2026-10-05", "emiDue": 16600, "amountPaid": 16600, "paidDate": "2026-10-26", "status": "paid" },
+      { "installmentNo": 18, "dueDate": "2026-11-05", "emiDue": 16600, "amountPaid": 8000, "paidDate": "2026-11-20", "status": "partial" },
+      { "installmentNo": 19, "dueDate": "2026-12-05", "emiDue": 16600, "amountPaid": 0, "paidDate": null, "status": "pending" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-08-05", "amount": 16600, "status": "failed", "failureReason": "insufficient_funds" },
+      { "attemptDate": "2026-09-05", "amount": 16600, "status": "success" },
+      { "attemptDate": "2026-10-05", "amount": 16600, "status": "failed", "failureReason": "insufficient_funds" },
+      { "attemptDate": "2026-11-05", "amount": 16600, "status": "failed", "failureReason": "insufficient_funds" },
+      { "attemptDate": "2026-11-12", "amount": 16600, "status": "failed", "failureReason": "insufficient_funds" }
+    ],
+    "transactions": [
+      { "txnId": "B123-S1", "date": "2026-06-01", "type": "credit", "category": "salary", "amount": 85000 },
+      { "txnId": "B123-D1", "date": "2026-06-12", "type": "debit", "category": "utility", "amount": 4200 },
+      { "txnId": "B123-S2", "date": "2026-07-01", "type": "credit", "category": "salary", "amount": 85000 },
+      { "txnId": "B123-D2", "date": "2026-07-15", "type": "debit", "category": "utility", "amount": 4500 },
+      { "txnId": "B123-S3", "date": "2026-08-01", "type": "credit", "category": "salary", "amount": 85000 },
+      { "txnId": "B123-D3", "date": "2026-08-18", "type": "debit", "category": "cash_withdrawal", "amount": 10000 },
+      { "txnId": "B123-S4", "date": "2026-09-01", "type": "credit", "category": "salary", "amount": 85000 },
+      { "txnId": "B123-D4", "date": "2026-09-17", "type": "debit", "category": "emi", "amount": 16600 },
+      { "txnId": "B123-S5", "date": "2026-10-01", "type": "credit", "category": "salary", "amount": 52000 },
+      { "txnId": "B123-D5", "date": "2026-10-20", "type": "debit", "category": "utility", "amount": 5100 },
+      { "txnId": "B123-S6", "date": "2026-11-01", "type": "credit", "category": "salary", "amount": 48000 },
+      { "txnId": "B123-D6", "date": "2026-11-22", "type": "debit", "category": "cash_withdrawal", "amount": 8500 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 62000 },
+      { "month": "2026-07", "accountBalance": 58000 },
+      { "month": "2026-08", "accountBalance": 55000 },
+      { "month": "2026-09", "accountBalance": 31000 },
+      { "month": "2026-10", "accountBalance": 14500 },
+      { "month": "2026-11", "accountBalance": 6200 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 200000, "utilizedAmount": 60000 },
+      { "month": "2026-07", "creditLimit": 200000, "utilizedAmount": 68000 },
+      { "month": "2026-08", "creditLimit": 200000, "utilizedAmount": 82000 },
+      { "month": "2026-09", "creditLimit": 200000, "utilizedAmount": 116000 },
+      { "month": "2026-10", "creditLimit": 200000, "utilizedAmount": 144000 },
+      { "month": "2026-11", "creditLimit": 200000, "utilizedAmount": 172000 }
+    ]
+  },
+  {
+    "borrowerId": "B104",
+    "displayName": "Neha Deshmukh",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 110000,
+    "loan": {
+      "loanId": "HL-201104",
+      "productType": "home",
+      "sanctionedAmount": 2500000,
+      "disbursementDate": "2025-06-01",
+      "tenureMonths": 180,
+      "interestRatePct": 8.9,
+      "emiAmount": 25200,
+      "outstandingBalance": 2380000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 13, "dueDate": "2026-06-05", "emiDue": 25200, "amountPaid": 25200, "paidDate": "2026-06-05", "status": "paid" },
+      { "installmentNo": 14, "dueDate": "2026-07-05", "emiDue": 25200, "amountPaid": 25200, "paidDate": "2026-07-05", "status": "paid" },
+      { "installmentNo": 15, "dueDate": "2026-08-05", "emiDue": 25200, "amountPaid": 25200, "paidDate": "2026-08-05", "status": "paid" },
+      { "installmentNo": 16, "dueDate": "2026-09-05", "emiDue": 25200, "amountPaid": 25200, "paidDate": "2026-09-05", "status": "paid" },
+      { "installmentNo": 17, "dueDate": "2026-10-05", "emiDue": 25200, "amountPaid": 25200, "paidDate": "2026-10-05", "status": "paid" },
+      { "installmentNo": 18, "dueDate": "2026-11-05", "emiDue": 25200, "amountPaid": 25200, "paidDate": "2026-11-05", "status": "paid" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-09-05", "amount": 25200, "status": "success" },
+      { "attemptDate": "2026-10-05", "amount": 25200, "status": "success" },
+      { "attemptDate": "2026-11-05", "amount": 25200, "status": "success" }
+    ],
+    "transactions": [
+      { "txnId": "B104-T1", "date": "2026-06-01", "type": "credit", "category": "salary", "amount": 110000 },
+      { "txnId": "B104-T2", "date": "2026-07-01", "type": "credit", "category": "salary", "amount": 110000 },
+      { "txnId": "B104-T3", "date": "2026-08-01", "type": "credit", "category": "salary", "amount": 110000 },
+      { "txnId": "B104-T4", "date": "2026-09-01", "type": "credit", "category": "salary", "amount": 110000 },
+      { "txnId": "B104-T5", "date": "2026-10-01", "type": "credit", "category": "salary", "amount": 110000 },
+      { "txnId": "B104-T6", "date": "2026-11-01", "type": "credit", "category": "salary", "amount": 110000 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 95000 },
+      { "month": "2026-07", "accountBalance": 94000 },
+      { "month": "2026-08", "accountBalance": 96000 },
+      { "month": "2026-09", "accountBalance": 92000 },
+      { "month": "2026-10", "accountBalance": 91000 },
+      { "month": "2026-11", "accountBalance": 90000 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 200000, "utilizedAmount": 60000 },
+      { "month": "2026-07", "creditLimit": 200000, "utilizedAmount": 64000 },
+      { "month": "2026-08", "creditLimit": 200000, "utilizedAmount": 70000 },
+      { "month": "2026-09", "creditLimit": 200000, "utilizedAmount": 112000 },
+      { "month": "2026-10", "creditLimit": 200000, "utilizedAmount": 146000 },
+      { "month": "2026-11", "creditLimit": 200000, "utilizedAmount": 176000 }
+    ]
+  },
+  {
+    "borrowerId": "B105",
+    "displayName": "Rajesh Verma",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 120000,
+    "loan": {
+      "loanId": "BL-880105",
+      "productType": "business",
+      "sanctionedAmount": 1200000,
+      "disbursementDate": "2025-05-01",
+      "tenureMonths": 36,
+      "interestRatePct": 15.0,
+      "emiAmount": 41600,
+      "outstandingBalance": 985000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 13, "dueDate": "2026-06-27", "emiDue": 41600, "amountPaid": 41600, "paidDate": "2026-06-27", "status": "paid" },
+      { "installmentNo": 14, "dueDate": "2026-07-27", "emiDue": 41600, "amountPaid": 41600, "paidDate": "2026-07-27", "status": "paid" },
+      { "installmentNo": 15, "dueDate": "2026-08-27", "emiDue": 41600, "amountPaid": 0, "paidDate": null, "status": "missed" },
+      { "installmentNo": 16, "dueDate": "2026-09-27", "emiDue": 41600, "amountPaid": 0, "paidDate": null, "status": "missed" },
+      { "installmentNo": 17, "dueDate": "2026-10-27", "emiDue": 41600, "amountPaid": 0, "paidDate": null, "status": "missed" },
+      { "installmentNo": 18, "dueDate": "2026-11-27", "emiDue": 41600, "amountPaid": 0, "paidDate": null, "status": "missed" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-09-27", "amount": 41600, "status": "failed", "failureReason": "insufficient_funds" },
+      { "attemptDate": "2026-10-27", "amount": 41600, "status": "failed", "failureReason": "insufficient_funds" },
+      { "attemptDate": "2026-11-27", "amount": 41600, "status": "failed", "failureReason": "insufficient_funds" }
+    ],
+    "transactions": [
+      { "txnId": "B105-T1", "date": "2026-06-02", "type": "credit", "category": "business_income", "amount": 125000 },
+      { "txnId": "B105-T2", "date": "2026-07-02", "type": "credit", "category": "business_income", "amount": 120000 },
+      { "txnId": "B105-T3", "date": "2026-08-02", "type": "credit", "category": "business_income", "amount": 110000 },
+      { "txnId": "B105-T4", "date": "2026-09-02", "type": "credit", "category": "business_income", "amount": 75000 },
+      { "txnId": "B105-T5", "date": "2026-10-02", "type": "credit", "category": "business_income", "amount": 55000 },
+      { "txnId": "B105-T6", "date": "2026-11-02", "type": "credit", "category": "business_income", "amount": 42000 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 110000 },
+      { "month": "2026-07", "accountBalance": 95000 },
+      { "month": "2026-08", "accountBalance": 72000 },
+      { "month": "2026-09", "accountBalance": 40000 },
+      { "month": "2026-10", "accountBalance": 18000 },
+      { "month": "2026-11", "accountBalance": 8000 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 300000, "utilizedAmount": 120000 },
+      { "month": "2026-07", "creditLimit": 300000, "utilizedAmount": 150000 },
+      { "month": "2026-08", "creditLimit": 300000, "utilizedAmount": 210000 },
+      { "month": "2026-09", "creditLimit": 300000, "utilizedAmount": 255000 },
+      { "month": "2026-10", "creditLimit": 300000, "utilizedAmount": 276000 },
+      { "month": "2026-11", "creditLimit": 300000, "utilizedAmount": 288000 }
+    ]
+  },
+  {
+    "borrowerId": "B106",
+    "displayName": "Sneha Menon",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 68000,
+    "loan": {
+      "loanId": "PL-401106",
+      "productType": "personal",
+      "sanctionedAmount": 350000,
+      "disbursementDate": "2025-06-01",
+      "tenureMonths": 36,
+      "interestRatePct": 13.0,
+      "emiAmount": 11790,
+      "outstandingBalance": 248000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 13, "dueDate": "2026-06-20", "emiDue": 11790, "amountPaid": 11790, "paidDate": "2026-06-20", "status": "paid" },
+      { "installmentNo": 14, "dueDate": "2026-07-20", "emiDue": 11790, "amountPaid": 11790, "paidDate": "2026-07-20", "status": "paid" },
+      { "installmentNo": 15, "dueDate": "2026-08-20", "emiDue": 11790, "amountPaid": 11790, "paidDate": "2026-08-20", "status": "paid" },
+      { "installmentNo": 16, "dueDate": "2026-09-20", "emiDue": 11790, "amountPaid": 11790, "paidDate": "2026-09-20", "status": "paid" },
+      { "installmentNo": 17, "dueDate": "2026-10-20", "emiDue": 11790, "amountPaid": 11790, "paidDate": "2026-10-20", "status": "paid" },
+      { "installmentNo": 18, "dueDate": "2026-11-20", "emiDue": 11790, "amountPaid": 0, "paidDate": null, "status": "missed" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-09-20", "amount": 11790, "status": "success" },
+      { "attemptDate": "2026-10-20", "amount": 11790, "status": "success" },
+      { "attemptDate": "2026-11-20", "amount": 11790, "status": "failed", "failureReason": "mandate_revoked" }
+    ],
+    "transactions": [
+      { "txnId": "B106-T1", "date": "2026-06-01", "type": "credit", "category": "salary", "amount": 68000 },
+      { "txnId": "B106-T2", "date": "2026-07-01", "type": "credit", "category": "salary", "amount": 68000 },
+      { "txnId": "B106-T3", "date": "2026-08-01", "type": "credit", "category": "salary", "amount": 68000 },
+      { "txnId": "B106-T4", "date": "2026-09-01", "type": "credit", "category": "salary", "amount": 68000 },
+      { "txnId": "B106-T5", "date": "2026-10-01", "type": "credit", "category": "salary", "amount": 68000 },
+      { "txnId": "B106-T6", "date": "2026-11-01", "type": "credit", "category": "salary", "amount": 67000 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 48000 },
+      { "month": "2026-07", "accountBalance": 49000 },
+      { "month": "2026-08", "accountBalance": 47000 },
+      { "month": "2026-09", "accountBalance": 46500 },
+      { "month": "2026-10", "accountBalance": 46000 },
+      { "month": "2026-11", "accountBalance": 45000 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 150000, "utilizedAmount": 45000 },
+      { "month": "2026-07", "creditLimit": 150000, "utilizedAmount": 46000 },
+      { "month": "2026-08", "creditLimit": 150000, "utilizedAmount": 45000 },
+      { "month": "2026-09", "creditLimit": 150000, "utilizedAmount": 48000 },
+      { "month": "2026-10", "creditLimit": 150000, "utilizedAmount": 47000 },
+      { "month": "2026-11", "creditLimit": 150000, "utilizedAmount": 49500 }
+    ]
+  },
+  {
+    "borrowerId": "B107",
+    "displayName": "Karan Malhotra",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 72000,
+    "loan": {
+      "loanId": "ED-102107",
+      "productType": "education",
+      "sanctionedAmount": 450000,
+      "disbursementDate": "2025-06-01",
+      "tenureMonths": 36,
+      "interestRatePct": 11.2,
+      "emiAmount": 14780,
+      "outstandingBalance": 332000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 13, "dueDate": "2026-06-05", "emiDue": 14780, "amountPaid": 14780, "paidDate": "2026-06-05", "status": "paid" },
+      { "installmentNo": 14, "dueDate": "2026-07-05", "emiDue": 14780, "amountPaid": 14780, "paidDate": "2026-07-05", "status": "paid" },
+      { "installmentNo": 15, "dueDate": "2026-08-05", "emiDue": 14780, "amountPaid": 14780, "paidDate": "2026-08-05", "status": "paid" },
+      { "installmentNo": 16, "dueDate": "2026-09-05", "emiDue": 14780, "amountPaid": 14780, "paidDate": "2026-09-05", "status": "paid" },
+      { "installmentNo": 17, "dueDate": "2026-10-05", "emiDue": 14780, "amountPaid": 8000, "paidDate": "2026-10-12", "status": "partial" },
+      { "installmentNo": 18, "dueDate": "2026-11-05", "emiDue": 14780, "amountPaid": 8000, "paidDate": "2026-11-12", "status": "partial" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-09-05", "amount": 14780, "status": "success" },
+      { "attemptDate": "2026-10-05", "amount": 14780, "status": "success" },
+      { "attemptDate": "2026-11-05", "amount": 14780, "status": "success" }
+    ],
+    "transactions": [
+      { "txnId": "B107-T1", "date": "2026-06-01", "type": "credit", "category": "salary", "amount": 72000 },
+      { "txnId": "B107-T2", "date": "2026-07-01", "type": "credit", "category": "salary", "amount": 72000 },
+      { "txnId": "B107-T3", "date": "2026-08-01", "type": "credit", "category": "salary", "amount": 72000 },
+      { "txnId": "B107-T4", "date": "2026-09-01", "type": "credit", "category": "salary", "amount": 64000 },
+      { "txnId": "B107-T5", "date": "2026-10-01", "type": "credit", "category": "salary", "amount": 60000 },
+      { "txnId": "B107-T6", "date": "2026-11-01", "type": "credit", "category": "salary", "amount": 58000 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 48000 },
+      { "month": "2026-07", "accountBalance": 47000 },
+      { "month": "2026-08", "accountBalance": 46500 },
+      { "month": "2026-09", "accountBalance": 45000 },
+      { "month": "2026-10", "accountBalance": 44000 },
+      { "month": "2026-11", "accountBalance": 43000 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 150000, "utilizedAmount": 45000 },
+      { "month": "2026-07", "creditLimit": 150000, "utilizedAmount": 46500 },
+      { "month": "2026-08", "creditLimit": 150000, "utilizedAmount": 48000 },
+      { "month": "2026-09", "creditLimit": 150000, "utilizedAmount": 51000 },
+      { "month": "2026-10", "creditLimit": 150000, "utilizedAmount": 54000 },
+      { "month": "2026-11", "creditLimit": 150000, "utilizedAmount": 57000 }
+    ]
+  },
+  {
+    "borrowerId": "B108",
+    "displayName": "Divya Kapoor",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 65000,
+    "loan": {
+      "loanId": "GL-701108",
+      "productType": "gold",
+      "sanctionedAmount": 250000,
+      "disbursementDate": "2025-06-01",
+      "tenureMonths": 24,
+      "interestRatePct": 11.0,
+      "emiAmount": 11650,
+      "outstandingBalance": 135000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 13, "dueDate": "2026-06-05", "emiDue": 11650, "amountPaid": 11650, "paidDate": "2026-06-05", "status": "paid" },
+      { "installmentNo": 14, "dueDate": "2026-07-05", "emiDue": 11650, "amountPaid": 11650, "paidDate": "2026-07-05", "status": "paid" },
+      { "installmentNo": 15, "dueDate": "2026-08-05", "emiDue": 11650, "amountPaid": 11650, "paidDate": "2026-08-05", "status": "paid" },
+      { "installmentNo": 16, "dueDate": "2026-09-05", "emiDue": 11650, "amountPaid": 11650, "paidDate": "2026-09-05", "status": "paid" },
+      { "installmentNo": 17, "dueDate": "2026-10-05", "emiDue": 11650, "amountPaid": 11650, "paidDate": "2026-10-05", "status": "paid" },
+      { "installmentNo": 18, "dueDate": "2026-11-05", "emiDue": 11650, "amountPaid": 11650, "paidDate": "2026-11-05", "status": "paid" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-09-05", "amount": 11650, "status": "success" },
+      { "attemptDate": "2026-10-05", "amount": 11650, "status": "success" },
+      { "attemptDate": "2026-11-05", "amount": 11650, "status": "success" }
+    ],
+    "transactions": [
+      { "txnId": "B108-T1", "date": "2026-06-01", "type": "credit", "category": "salary", "amount": 65000 },
+      { "txnId": "B108-T2", "date": "2026-07-01", "type": "credit", "category": "salary", "amount": 65000 },
+      { "txnId": "B108-T3", "date": "2026-08-01", "type": "credit", "category": "salary", "amount": 65000 },
+      { "txnId": "B108-T4", "date": "2026-09-01", "type": "credit", "category": "salary", "amount": 65000 },
+      { "txnId": "B108-T5", "date": "2026-10-01", "type": "credit", "category": "salary", "amount": 65000 },
+      { "txnId": "B108-T6", "date": "2026-11-01", "type": "credit", "category": "salary", "amount": 65000 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 64000 },
+      { "month": "2026-07", "accountBalance": 60000 },
+      { "month": "2026-08", "accountBalance": 56000 },
+      { "month": "2026-09", "accountBalance": 38000 },
+      { "month": "2026-10", "accountBalance": 33000 },
+      { "month": "2026-11", "accountBalance": 10000 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 100000, "utilizedAmount": 25000 },
+      { "month": "2026-07", "creditLimit": 100000, "utilizedAmount": 27000 },
+      { "month": "2026-08", "creditLimit": 100000, "utilizedAmount": 26000 },
+      { "month": "2026-09", "creditLimit": 100000, "utilizedAmount": 28000 },
+      { "month": "2026-10", "creditLimit": 100000, "utilizedAmount": 29000 },
+      { "month": "2026-11", "creditLimit": 100000, "utilizedAmount": 30000 }
+    ]
+  },
+  {
+    "borrowerId": "B109",
+    "displayName": "Siddharth Joshi",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 60000,
+    "loan": {
+      "loanId": "PL-901109",
+      "productType": "personal",
+      "sanctionedAmount": 200000,
+      "disbursementDate": "2026-09-20",
+      "tenureMonths": 24,
+      "interestRatePct": 12.8,
+      "emiAmount": 9500,
+      "outstandingBalance": 185000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 1, "dueDate": "2026-10-20", "emiDue": 9500, "amountPaid": 9500, "paidDate": "2026-10-20", "status": "paid" },
+      { "installmentNo": 2, "dueDate": "2026-11-20", "emiDue": 9500, "amountPaid": 9500, "paidDate": "2026-11-20", "status": "paid" },
+      { "installmentNo": 3, "dueDate": "2026-12-20", "emiDue": 9500, "amountPaid": 0, "paidDate": null, "status": "pending" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-10-20", "amount": 9500, "status": "success" },
+      { "attemptDate": "2026-11-20", "amount": 9500, "status": "success" }
+    ],
+    "transactions": [
+      { "txnId": "B109-T1", "date": "2026-10-01", "type": "credit", "category": "salary", "amount": 60000 },
+      { "txnId": "B109-T2", "date": "2026-11-01", "type": "credit", "category": "salary", "amount": 60000 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-10", "accountBalance": 42000 },
+      { "month": "2026-11", "accountBalance": 43000 }
+    ],
+    "utilization": []
+  },
+  {
+    "borrowerId": "B110",
+    "displayName": "Ananya Chatterjee",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 100000,
+    "loan": {
+      "loanId": "BL-602110",
+      "productType": "business",
+      "sanctionedAmount": 800000,
+      "disbursementDate": "2025-06-01",
+      "tenureMonths": 36,
+      "interestRatePct": 14.5,
+      "emiAmount": 27500,
+      "outstandingBalance": 640000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 13, "dueDate": "2026-06-16", "emiDue": 27500, "amountPaid": 27500, "paidDate": "2026-06-16", "status": "paid" },
+      { "installmentNo": 14, "dueDate": "2026-07-16", "emiDue": 27500, "amountPaid": 27500, "paidDate": "2026-07-16", "status": "paid" },
+      { "installmentNo": 15, "dueDate": "2026-08-16", "emiDue": 27500, "amountPaid": 27500, "paidDate": "2026-08-20", "status": "paid" },
+      { "installmentNo": 16, "dueDate": "2026-09-16", "emiDue": 27500, "amountPaid": 27500, "paidDate": "2026-09-28", "status": "paid" },
+      { "installmentNo": 17, "dueDate": "2026-10-16", "emiDue": 27500, "amountPaid": 0, "paidDate": null, "status": "missed" },
+      { "installmentNo": 18, "dueDate": "2026-11-16", "emiDue": 27500, "amountPaid": 0, "paidDate": null, "status": "missed" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-09-16", "amount": 27500, "status": "failed", "failureReason": "insufficient_funds" },
+      { "attemptDate": "2026-10-16", "amount": 27500, "status": "failed", "failureReason": "insufficient_funds" },
+      { "attemptDate": "2026-11-16", "amount": 27500, "status": "failed", "failureReason": "insufficient_funds" }
+    ],
+    "transactions": [
+      { "txnId": "B110-T1", "date": "2026-06-01", "type": "credit", "category": "business_income", "amount": 100000 },
+      { "txnId": "B110-T2", "date": "2026-07-01", "type": "credit", "category": "business_income", "amount": 100000 },
+      { "txnId": "B110-T3", "date": "2026-08-01", "type": "credit", "category": "business_income", "amount": 100000 },
+      { "txnId": "B110-T4", "date": "2026-09-01", "type": "credit", "category": "business_income", "amount": 60000 },
+      { "txnId": "B110-T5", "date": "2026-10-01", "type": "credit", "category": "business_income", "amount": 50000 },
+      { "txnId": "B110-T6", "date": "2026-11-01", "type": "credit", "category": "business_income", "amount": 40000 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 85000 },
+      { "month": "2026-07", "accountBalance": 78000 },
+      { "month": "2026-08", "accountBalance": 68000 },
+      { "month": "2026-09", "accountBalance": 35000 },
+      { "month": "2026-10", "accountBalance": 25000 },
+      { "month": "2026-11", "accountBalance": 12000 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 250000, "utilizedAmount": 110000 },
+      { "month": "2026-07", "creditLimit": 250000, "utilizedAmount": 135000 },
+      { "month": "2026-08", "creditLimit": 250000, "utilizedAmount": 150000 },
+      { "month": "2026-09", "creditLimit": 250000, "utilizedAmount": 195000 },
+      { "month": "2026-10", "creditLimit": 250000, "utilizedAmount": 218000 },
+      { "month": "2026-11", "creditLimit": 250000, "utilizedAmount": 230000 }
+    ]
+  },
+  {
+    "borrowerId": "B111",
+    "displayName": "Farhan Qureshi",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 100000,
+    "loan": {
+      "loanId": "AL-405111",
+      "productType": "auto",
+      "sanctionedAmount": 700000,
+      "disbursementDate": "2025-06-01",
+      "tenureMonths": 48,
+      "interestRatePct": 10.5,
+      "emiAmount": 18000,
+      "outstandingBalance": 520000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 13, "dueDate": "2026-06-05", "emiDue": 18000, "amountPaid": 18000, "paidDate": "2026-06-05", "status": "paid" },
+      { "installmentNo": 14, "dueDate": "2026-07-05", "emiDue": 18000, "amountPaid": 18000, "paidDate": "2026-07-05", "status": "paid" },
+      { "installmentNo": 15, "dueDate": "2026-08-05", "emiDue": 18000, "amountPaid": 18000, "paidDate": "2026-08-05", "status": "paid" },
+      { "installmentNo": 16, "dueDate": "2026-09-05", "emiDue": 18000, "amountPaid": 18000, "paidDate": "2026-09-05", "status": "paid" },
+      { "installmentNo": 17, "dueDate": "2026-10-05", "emiDue": 18000, "amountPaid": 18000, "paidDate": "2026-10-05", "status": "paid" },
+      { "installmentNo": 18, "dueDate": "2026-11-05", "emiDue": 18000, "amountPaid": 18000, "paidDate": "2026-11-05", "status": "paid" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-09-05", "amount": 18000, "status": "success" },
+      { "attemptDate": "2026-10-05", "amount": 18000, "status": "failed", "failureReason": "insufficient_funds" },
+      { "attemptDate": "2026-10-08", "amount": 18000, "status": "success" },
+      { "attemptDate": "2026-11-05", "amount": 18000, "status": "failed", "failureReason": "insufficient_funds" },
+      { "attemptDate": "2026-11-08", "amount": 18000, "status": "success" }
+    ],
+    "transactions": [
+      { "txnId": "B111-T1", "date": "2026-06-01", "type": "credit", "category": "salary", "amount": 100000 },
+      { "txnId": "B111-T2", "date": "2026-07-01", "type": "credit", "category": "salary", "amount": 100000 },
+      { "txnId": "B111-T3", "date": "2026-08-01", "type": "credit", "category": "salary", "amount": 100000 },
+      { "txnId": "B111-T4", "date": "2026-09-01", "type": "credit", "category": "salary", "amount": 100000 },
+      { "txnId": "B111-T5", "date": "2026-10-01", "type": "credit", "category": "salary", "amount": 35000 },
+      { "txnId": "B111-T6", "date": "2026-11-01", "type": "credit", "category": "salary", "amount": 30000 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 84000 },
+      { "month": "2026-07", "accountBalance": 80000 },
+      { "month": "2026-08", "accountBalance": 76000 },
+      { "month": "2026-09", "accountBalance": 52000 },
+      { "month": "2026-10", "accountBalance": 32000 },
+      { "month": "2026-11", "accountBalance": 12000 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 200000, "utilizedAmount": 110000 },
+      { "month": "2026-07", "creditLimit": 200000, "utilizedAmount": 118000 },
+      { "month": "2026-08", "creditLimit": 200000, "utilizedAmount": 124000 },
+      { "month": "2026-09", "creditLimit": 200000, "utilizedAmount": 152000 },
+      { "month": "2026-10", "creditLimit": 200000, "utilizedAmount": 172000 },
+      { "month": "2026-11", "creditLimit": 200000, "utilizedAmount": 184000 }
+    ]
+  },
+  {
+    "borrowerId": "B112",
+    "displayName": "Pooja Bhatia",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 82000,
+    "loan": {
+      "loanId": "PL-309112",
+      "productType": "personal",
+      "sanctionedAmount": 300000,
+      "disbursementDate": "2025-06-01",
+      "tenureMonths": 36,
+      "interestRatePct": 12.0,
+      "emiAmount": 9960,
+      "outstandingBalance": 195000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 13, "dueDate": "2026-06-05", "emiDue": 9960, "amountPaid": 9960, "paidDate": "2026-06-05", "status": "paid" },
+      { "installmentNo": 14, "dueDate": "2026-07-05", "emiDue": 9960, "amountPaid": 9960, "paidDate": "2026-07-05", "status": "paid" },
+      { "installmentNo": 15, "dueDate": "2026-08-05", "emiDue": 9960, "amountPaid": 9960, "paidDate": "2026-08-15", "status": "paid" },
+      { "installmentNo": 16, "dueDate": "2026-09-05", "emiDue": 9960, "amountPaid": 9960, "paidDate": "2026-10-05", "status": "paid" },
+      { "installmentNo": 17, "dueDate": "2026-10-05", "emiDue": 9960, "amountPaid": 9960, "paidDate": "2026-10-20", "status": "paid" },
+      { "installmentNo": 18, "dueDate": "2026-11-05", "emiDue": 9960, "amountPaid": 9960, "paidDate": "2026-11-05", "status": "paid" }
+    ],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-09-05", "amount": 9960, "status": "success" },
+      { "attemptDate": "2026-10-05", "amount": 9960, "status": "success" },
+      { "attemptDate": "2026-11-05", "amount": 9960, "status": "success" }
+    ],
+    "transactions": [
+      { "txnId": "B112-T1", "date": "2026-06-01", "type": "credit", "category": "salary", "amount": 82000 },
+      { "txnId": "B112-T2", "date": "2026-07-01", "type": "credit", "category": "salary", "amount": 82000 },
+      { "txnId": "B112-T3", "date": "2026-08-01", "type": "credit", "category": "salary", "amount": 82000 },
+      { "txnId": "B112-T4", "date": "2026-09-01", "type": "credit", "category": "salary", "amount": 82000 },
+      { "txnId": "B112-T5", "date": "2026-10-01", "type": "credit", "category": "salary", "amount": 82000 },
+      { "txnId": "B112-T6", "date": "2026-11-01", "type": "credit", "category": "salary", "amount": 84000 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 45000 },
+      { "month": "2026-07", "accountBalance": 44000 },
+      { "month": "2026-08", "accountBalance": 43000 },
+      { "month": "2026-09", "accountBalance": 44000 },
+      { "month": "2026-10", "accountBalance": 46000 },
+      { "month": "2026-11", "accountBalance": 50000 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 150000, "utilizedAmount": 42000 },
+      { "month": "2026-07", "creditLimit": 150000, "utilizedAmount": 40000 },
+      { "month": "2026-08", "creditLimit": 150000, "utilizedAmount": 38000 },
+      { "month": "2026-09", "creditLimit": 150000, "utilizedAmount": 36000 },
+      { "month": "2026-10", "creditLimit": 150000, "utilizedAmount": 34000 },
+      { "month": "2026-11", "creditLimit": 150000, "utilizedAmount": 32000 }
+    ]
+  },
+  {
+    "borrowerId": "B113",
+    "displayName": "Nikhil Rao",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 55000,
+    "loan": {
+      "loanId": "PL-990113",
+      "productType": "personal",
+      "sanctionedAmount": 180000,
+      "disbursementDate": "2026-11-20",
+      "tenureMonths": 24,
+      "interestRatePct": 13.0,
+      "emiAmount": 8560,
+      "outstandingBalance": 180000
+    },
+    "repaymentSchedule": [
+      { "installmentNo": 1, "dueDate": "2026-12-20", "emiDue": 8560, "amountPaid": 0, "paidDate": null, "status": "pending" }
+    ],
+    "autoDebitAttempts": [],
+    "transactions": [],
+    "balanceSnapshots": [],
+    "utilization": []
+  },
+  {
+    "borrowerId": "B114",
+    "displayName": "Kavita Reddy",
+    "asOfDate": "2026-11-30",
+    "declaredMonthlyIncome": 90000,
+    "loan": {
+      "loanId": "HL-512114",
+      "productType": "home",
+      "sanctionedAmount": 1800000,
+      "disbursementDate": "2025-06-01",
+      "tenureMonths": 180,
+      "interestRatePct": 9.1,
+      "emiAmount": 18350,
+      "outstandingBalance": 1710000
+    },
+    "repaymentSchedule": [],
+    "autoDebitAttempts": [
+      { "attemptDate": "2026-09-05", "amount": 18350, "status": "success" },
+      { "attemptDate": "2026-10-05", "amount": 18350, "status": "success" },
+      { "attemptDate": "2026-11-05", "amount": 18350, "status": "success" }
+    ],
+    "transactions": [
+      { "txnId": "B114-T1", "date": "2026-06-01", "type": "credit", "category": "salary", "amount": 90000 },
+      { "txnId": "B114-T2", "date": "2026-07-01", "type": "credit", "category": "salary", "amount": 90000 },
+      { "txnId": "B114-T3", "date": "2026-08-01", "type": "credit", "category": "salary", "amount": 90000 },
+      { "txnId": "B114-T4", "date": "2026-09-01", "type": "credit", "category": "salary", "amount": 66000 },
+      { "txnId": "B114-T5", "date": "2026-10-01", "type": "credit", "category": "salary", "amount": 63000 },
+      { "txnId": "B114-T6", "date": "2026-11-01", "type": "credit", "category": "salary", "amount": 60000 }
+    ],
+    "balanceSnapshots": [
+      { "month": "2026-06", "accountBalance": 82000 },
+      { "month": "2026-07", "accountBalance": 80000 },
+      { "month": "2026-08", "accountBalance": 78000 },
+      { "month": "2026-09", "accountBalance": 56000 },
+      { "month": "2026-10", "accountBalance": 52000 },
+      { "month": "2026-11", "accountBalance": 48000 }
+    ],
+    "utilization": [
+      { "month": "2026-06", "creditLimit": 200000, "utilizedAmount": 120000 },
+      { "month": "2026-07", "creditLimit": 200000, "utilizedAmount": 124000 },
+      { "month": "2026-08", "creditLimit": 200000, "utilizedAmount": 130000 },
+      { "month": "2026-09", "creditLimit": 200000, "utilizedAmount": 144000 },
+      { "month": "2026-10", "creditLimit": 200000, "utilizedAmount": 152000 },
+      { "month": "2026-11", "creditLimit": 200000, "utilizedAmount": 160000 }
+    ]
+  }
+]
